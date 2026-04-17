@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <!-- SEO Meta Tags -->
+  <title>tanha - Order Food Online | Jaipur's Best Food Delivery Service</title>
+  <meta name="description" content="Order delicious food from 15+ top restaurants in Jaipur. Fast delivery within 30 minutes. Indian, Chinese, Italian, and more cuisines available. Free delivery on first order!">
+  <meta name="keywords" content="food delivery, Jaipur restaurants, online food order, fast delivery, Indian food, Chinese food, pizza delivery, burger delivery, tanha food">
+  <meta name="author" content="tanha Food Delivery">
+  <meta name="robots" content="index, follow">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tanha.vercel.app/">
+  <meta property="og:title" content="tanha - Order Food Online | Jaipur's Best Food Delivery">
+  <meta property="og:description" content="Order delicious food from 15+ top restaurants in Jaipur. Fast delivery within 30 minutes.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1495521821757-a1efb6729352?auto=format&fit=crop&w=1200&q=80">
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://tanha.vercel.app/">
+  <meta property="twitter:title" content="tanha - Order Food Online | Jaipur">
+  <meta property="twitter:description" content="Order delicious food from 15+ top restaurants in Jaipur. Fast delivery within 30 minutes.">
+  <meta property="twitter:image" content="https://images.unsplash.com/photo-1495521821757-a1efb6729352?auto=format&fit=crop&w=1200&q=80">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍕</text></svg>">
+  
+  <!-- Fonts & Styles -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+  
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEstablishment",
+    "name": "tanha Food Delivery",
+    "description": "Online food delivery service in Jaipur",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Food Street, MI Road",
+      "addressLocality": "Jaipur",
+      "addressRegion": "Rajasthan",
+      "postalCode": "302001",
+      "addressCountry": "IN"
+    },
+    "telephone": "+91-141-1234567",
+    "servesCuisine": ["Indian", "Chinese", "Italian", "Rajasthani", "Fast Food"],
+    "priceRange": "₹₹",
+    "openingHours": "Mo-Su 09:00-23:00",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "50000"
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- HEADER / NAVBAR -->
+  <header class="site-header sticky">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">🍕 tanha</a>
+      <div class="search-bar-header">
+        <input id="searchInput" type="search" placeholder="Search restaurants, dishes, cuisines..." aria-label="Search">
+      </div>
+      <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu">
+        
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="main-nav" id="mainNav">
+        <a href="about.html" class="btn small">About</a>
+        <a href="faq.html" class="btn small">FAQ</a>
+        <a href="contact.html" class="btn small">Contact</a>
+        <a href="cart.html" class="btn small">🛒 Cart (<span id="cartCount">0</span>)</a>
+        <a href="login.html" class="btn small">Login</a>
+        <a href="signup.html" class="btn small primary">Sign up</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO BANNER -->
+    <section class="hero-banner">
+      <div class="hero-overlay"></div>
+      <img class="hero-bg" src="https://images.unsplash.com/photo-1495521821757-a1efb6729352?auto=format&fit=crop&w=1600&h=400&q=80" alt="Banner">
+      <div class="container hero-content">
+        <h1>Order Food & Drinks From Your Favorite Restaurants</h1>
+        <p>Get it delivered in 30 minutes | Free delivery on first order</p>
+      </div>
+    </section>
+
+    <!-- DELIVERY BANNER / PROMO -->
+    <section class="promo-banner">
+      <div class="container">
+        <div class="promo-box">
+          <span class="promo-tag">⚡ FAST</span>
+          <h3>30 min Delivery</h3>
+          <p>Quick & hot</p>
+        </div>
+        <div class="promo-box">
+          <span class="promo-tag">🎉 OFFER</span>
+          <h3>50% Off</h3>
+          <p>On first order</p>
+        </div>
+        <div class="promo-box">
+          <span class="promo-tag">⭐ RATED</span>
+          <h3>4.8★ Rating</h3>
+          <p>100K+ reviews</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED RESTAURANTS (WITH IMAGES) -->
+    <section class="container featured-section">
+      <div class="section-header">
+        <h2>Featured Restaurants Near You</h2>
+        <p class="subtitle-text">Discover top-rated restaurants with amazing food</p>
+      </div>
+      
+      <div class="featured-restaurants" id="featuredContainer">
+        <!-- Dynamically filled with top 3 restaurants -->
+      </div>
+    </section>
+
+    <!-- FILTERS & SORTING -->
+    <section class="container filters-section">
+      <div class="filters-wrapper">
+        <div class="filter-group">
+          <label>Filter by Cuisine:</label>
+          <select id="cuisineFilter" class="filter-select">
+            <option value="">All Cuisines</option>
+            <option value="Rajasthani">Rajasthani</option>
+            <option value="North Indian">North Indian</option>
+            <option value="Punjabi">Punjabi</option>
+            <option value="Chinese">Chinese</option>
+            <option value="Italian">Italian</option>
+            <option value="Cafe">Cafe</option>
+            <option value="Desserts & Drinks">Desserts & Drinks</option>
+            <option value="Multi-Cuisine">Multi-Cuisine</option>
+            <option value="Fast Food">Fast Food</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label>Sort by:</label>
+          <select id="sortFilter" class="filter-select">
+            <option value="name">Alphabetical</option>
+            <option value="rating">Highest Rated</option>
+            <option value="price">Price: Low to High</option>
+            <option value="delivery">Fastest Delivery</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label>Rating:</label>
+          <select id="ratingFilter" class="filter-select">
+            <option value="">All Ratings</option>
+            <option value="4.7">4.7★ & Above</option>
+            <option value="4.5">4.5★ & Above</option>
+            <option value="4">4★ & Above</option>
+          </select>
+        </div>
+
+        <button class="btn-reset" onclick="resetFilters()">Reset Filters</button>
+      </div>
+    </section>
+
+    <!-- ALL RESTAURANTS GRID -->
+    <section class="container all-restaurants-section">
+      <div class="section-header">
+        <h2>All Restaurants in Jaipur</h2>
+        <p class="subtitle-text">Browse <span id="restaurantCount">10</span> restaurants</p>
+      </div>
+      
+      <div class="restaurants-grid" id="restaurantsContainer">
+        <!-- Dynamically filled with all restaurants -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>🍕 tanha</h4>
+          <p>Your favorite food delivery platform. Get delicious food delivered to your door in minutes.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Brand</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Refund Policy</a></li>
+            <li><a href="#">Contact Support</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Download App</h4>
+          <p class="small-text">Available on iOS and Android</p>
+          <div class="app-buttons">
+            <button class="app-btn">📱 iOS App</button>
+            <button class="app-btn">🤖 Android App</button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> tanha Food Delivery. All rights reserved.</p>
+        <p class="small-text">Made with ❤️ for food lovers</p>
+      </div>
+    </div>
+    <center>Made by Shikshit</center>
+  </footer>
+</body>
+</html>
